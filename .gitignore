@@ -1,0 +1,14 @@
+.idea/
+.DS_Store
+
+# Go build/test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Optional: local env files
+.env
